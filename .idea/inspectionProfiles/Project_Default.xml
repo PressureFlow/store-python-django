@@ -1,0 +1,84 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyInterpreterInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="asgiref" />
+          <option value="backends" />
+          <option value="beartype" />
+          <option value="certifi" />
+          <option value="charset-normalizer" />
+          <option value="distlib" />
+          <option value="Django" />
+          <option value="django-environ" />
+          <option value="django-environment" />
+          <option value="django-storages" />
+          <option value="dotenv" />
+          <option value="filelock" />
+          <option value="idna" />
+          <option value="jmespath" />
+          <option value="markdown-it-py" />
+          <option value="mdurl" />
+          <option value="MyProject" />
+          <option value="numpy" />
+          <option value="opt_einsum" />
+          <option value="pillow" />
+          <option value="platformdirs" />
+          <option value="plum-dispatch" />
+          <option value="Pygments" />
+          <option value="python-dateutil" />
+          <option value="python-dotenv" />
+          <option value="requests" />
+          <option value="rich" />
+          <option value="s3transfer" />
+          <option value="scipy" />
+          <option value="six" />
+          <option value="sqlparse" />
+          <option value="stevedore" />
+          <option value="types-awscrt" />
+          <option value="types-s3transfer" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+          <option value="urllib3" />
+          <option value="virtualenv" />
+          <option value="virtualenv-clone" />
+          <option value="virtualenvwrapper" />
+          <option value="beautifulsoup4" />
+          <option value="django-appconf" />
+          <option value="django-ckeditor" />
+          <option value="django-imagekit" />
+          <option value="django-js-asset" />
+          <option value="django-map-widgets" />
+          <option value="django-modeltranslation" />
+          <option value="django-phonenumber-field" />
+          <option value="docopt" />
+          <option value="gunicorn" />
+          <option value="Js2Py" />
+          <option value="packaging" />
+          <option value="phonenumberslite" />
+          <option value="pilkit" />
+          <option value="pipwin" />
+          <option value="pyjsparser" />
+          <option value="PyPrind" />
+          <option value="pySmartDL" />
+          <option value="soupsieve" />
+          <option value="tzlocal" />
+          <option value="whitenoise" />
+          <option value="django-compressor" />
+          <option value="django-libsass" />
+          <option value="django-filter" />
+          <option value="django-import-export" />
+          <option value="pytz" />
+          <option value="Unidecode" />
+          <option value="gspread" />
+          <option value="deepl" />
+          <option value="google-cloud-translate" />
+          <option value="psycopg2-binary" />
+          <option value="dj_database_url" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
